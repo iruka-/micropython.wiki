@@ -4,4 +4,4 @@
 
 ### h3です
 
-リンクです[りんく](github.co.jp)
+リンクです[りんく](http://github.co.jp/)
