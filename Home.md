@@ -6,7 +6,7 @@
 
 リンクです[りんく](http://github.co.jp/)
 
-**asdasd**
+****asdasd****
 qweqweqwe
 
-**BOLD**
+BOLD
